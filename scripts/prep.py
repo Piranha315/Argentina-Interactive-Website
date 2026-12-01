@@ -17,6 +17,7 @@ op=wb('NE.TRD.GNFS.ZS')
 out['open']={c:[[y,round(op[c][y],1)] for y in Y if y in op[c]] for c in op}
 gx,gm,sx_,sm=[wb(i)['ARG'] for i in ('BX.GSR.MRCH.CD','BM.GSR.MRCH.CD','BX.GSR.NFSV.CD','BM.GSR.NFSV.CD')]
 out['bal']=[[y,round((gx[y]-gm[y])/1e9,1),round((sx_[y]-sm[y])/1e9,1)] for y in Y]
+out['gtrade']=[[y,round(gx[y]/1e9,1),round(gm[y]/1e9,1)] for y in Y]
 fi,fo=wb('BX.KLT.DINV.WD.GD.ZS')['ARG'],wb('BM.KLT.DINV.WD.GD.ZS')['ARG']
 out['fdi']=[[y,round(fi[y],2),round(fo[y],2)] for y in Y]
 cpi=wb('FP.CPI.TOTL.ZG')['ARG']; out['cpi']=[[y,round(cpi[y],1)] for y in Y if y in cpi]
