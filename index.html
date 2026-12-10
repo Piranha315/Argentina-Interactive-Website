@@ -552,7 +552,14 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
   </figure>
   <p><strong>The 20-year story.</strong> Manufactures rose during the 2000s boom (machinery and vehicles from 9.5% to 15.4% of exports by 2014), then fell back to 11.5%. Fuels collapsed after 2004 and are recovering with Vaca Muerta. The export base remains tied to the land.</p>
   <figure class="plate">
-    <h4>Figure 6. Main trading partners, 2024</h4>
+    <h4>Figure 6. How concentrated are Argentina's exports? 1995–2025</h4>
+    <p class="sub">UNCTAD product concentration index (Herfindahl-Hirschman, normalized): 0 = exports spread evenly over all products, 1 = a single product.</p>
+    <div id="fig-conc"></div>
+    <figcaption>Source: UNCTADstat, country profile of Argentina, product concentration index of merchandise exports (data updated 30 October 2026); chart by the team.</figcaption>
+  </figure>
+  <p><strong>A narrowing basket.</strong> Argentina's export concentration index more than doubled, from 0.12 in 1995 to 0.28 in 2025, peaking at 0.31 in 2021. That is almost three times the developing-economy average (0.10) and four times the developed-economy average (0.07). UNCTAD's diversification index, which measures how different a country's export mix is from the world's, rose from 0.57 to 0.70 over the same period. Argentina has become more specialized in a few land-based products, the soybean complex above all, which fits its farm RCA in Chapter IV and leaves export earnings exposed to a single harvest, as the 2023 drought showed.</p>
+  <figure class="plate">
+    <h4>Figure 7. Main trading partners, 2024</h4>
     <p class="sub">Share of Argentina's goods exports and imports, %.</p>
     <div class="split"><div id="fig-xp"></div><div id="fig-mp"></div></div>
     <figcaption>Source: UN Comtrade, 2024, reported by Argentina. Herfindahl index computed by the team over all partners.</figcaption>
@@ -563,7 +570,7 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
   <p>Yes, and closely. We regressed log exports to each partner on the partner's log GDP and log distance from Buenos Aires.</p>
   <p class="note" style="font-family:var(--f-disp);font-size:20px;border-left-color:var(--celeste-ink)" id="grav-eq"></p>
   <figure class="plate">
-    <h4>Figure 7. Exports against distance, 2024</h4>
+    <h4>Figure 8. Exports against distance, 2024</h4>
     <p class="sub">Each dot is a partner. Vertical: log exports adjusted for partner size (ln exports − 1.155 × ln GDP). Horizontal: distance between capitals, km (log scale).</p>
     <div id="fig-grav"></div>
     <figcaption>Method: OLS on 145 partners with positive 2024 exports (UN Comtrade) and GDP data (WDI 2024, current US$). Distance is great-circle distance between capitals from World Bank coordinates. Homoskedastic standard errors; no multilateral-resistance terms (single exporter).</figcaption>
@@ -578,7 +585,7 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
   <p class="lede">Balassa's revealed comparative advantage: RCA = (X<sub>i,k</sub> / X<sub>i</sub>) ÷ (X<sub>W,k</sub> / X<sub>W</sub>). Above 1, a country exports more of a good than its size in world trade predicts.</p>
   <p>We apply it to three broad sectors, using Argentina's 2025 goods exports of US$87 billion against world exports of about US$26 trillion.</p>
   <figure class="plate">
-    <h4>Figure 8. RCA in three broad sectors, 2025</h4>
+    <h4>Figure 9. RCA in three broad sectors, 2025</h4>
     <p class="sub">RCA on a log scale. Bars start at 1, the neutral line: green above it (revealed advantage, exported), red below it (disadvantage, imported).</p>
     <div id="fig-rca3"></div>
     <div class="scroll-x"><table>
@@ -594,7 +601,7 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
   <p><strong>Reading the three numbers.</strong> Agriculture (10.49) is a strong advantage: farm goods are about 60% of Argentina's exports but under 6% of world trade. Crude oil (1.173) is a small advantage, the first sign of Vaca Muerta in the export data. Plastics (0.251) are a strong disadvantage, so Argentina imports manufactured goods of this kind. That is the Heckscher-Ohlin pattern for a land-abundant country.</p>
   <h3>Exports, imports and the trade balance</h3>
   <figure class="plate">
-    <h4>Figure 9. Goods exports, imports and balance, 2005–2025</h4>
+    <h4>Figure 10. Goods exports, imports and balance, 2005–2025</h4>
     <p class="sub">Lines: goods exports and imports, US$ billion. Bars: goods balance (exports minus imports).</p>
     <div class="keyrow"><span><i style="background:var(--t-wheat)"></i>Exports</span><span><i style="background:var(--celeste-ink)"></i>Imports</span><span><i style="background:var(--good)"></i>Surplus</span><span><i style="background:var(--bad)"></i>Deficit</span></div>
     <div id="fig-gtrade"></div>
@@ -603,7 +610,7 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
   <p>Imports have grown slightly faster than exports: from 2005 to 2025 imports rose 2.6 times and exports 2.2 times, and the goods balance turned negative in 2015, 2017, 2018 and 2023. The 2024 swing to a record US$22.4 billion surplus came from a recovering harvest and a recession that cut imports, as stabilization restored confidence in the peso. The surplus narrowed to US$15.4 billion in 2025 as imports came back.</p>
   <h3>Land-abundant, not mineral-rich</h3>
   <figure class="plate">
-    <h4>Figure 10. Arable land per person, 2024</h4>
+    <h4>Figure 11. Arable land per person, 2024</h4>
     <p class="sub">Hectares per person.</p>
     <div id="fig-land"></div>
     <figcaption>Source: World Bank WDI, AG.LND.ARBL.HA.PC.</figcaption>
@@ -627,7 +634,7 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
     <div class="chain"><b>Autos in Mercosur</b><span class="pos">Downstream, high backward participation</span><p>Engines and parts come in; assembled pickups go to Brazil, through vertical multinationals (Ch. 6).</p></div>
   </div>
   <figure class="plate">
-    <h4>Figure 11. What Argentina imports to produce, 2024</h4>
+    <h4>Figure 12. What Argentina imports to produce, 2024</h4>
     <p class="sub">Top HS chapters, % of goods imports (US$ 60.8 billion).</p>
     <div id="fig-mchap"></div>
     <figcaption>Source: UN Comtrade, 2024, Argentina as reporter. Oilseed imports, largely from Paraguay, feed Argentina's own crushing plants: backward participation inside the soy chain.</figcaption>
@@ -677,7 +684,7 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
   <h2>Foreign direct investment</h2>
   <p class="lede">Inflows averaged 1.9% of GDP over 2015–2024, about half of Brazil's 3.4% and well below Chile's 4.7%. The inward stock is $127.6 billion, about a fifth of GDP, and it sits mostly in factories and mines.</p>
   <figure class="plate">
-    <h4>Figure 12. FDI inflows and outflows, 2005–2025</h4>
+    <h4>Figure 13. FDI inflows and outflows, 2005–2025</h4>
     <p class="sub">% of GDP. Bars: net inflows. Line: net outflows (Argentine investment abroad).</p>
     <div class="keyrow"><span><i style="background:var(--celeste)"></i>Inflows</span><span><i style="background:var(--s2)"></i>Outflows</span></div>
     <div id="fig-fdi"></div>
@@ -685,13 +692,13 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
   </figure>
   <div class="split">
     <figure class="plate" style="margin:0">
-      <h4>Figure 13. Who owns it</h4>
+      <h4>Figure 14. Who owns it</h4>
       <p class="sub">FDI stock by immediate investor country, end-2023, US$ billion.</p>
       <div id="fig-orig"></div>
       <figcaption>Source: BCRA, <i>Informe sobre Inversión Extranjera Directa al 31/12/2023</i>. *Holding-company hubs. As in the Ireland and "dark matter" readings, these record the immediate owner, not the ultimate parent.</figcaption>
     </figure>
     <figure class="plate" style="margin:0">
-      <h4>Figure 14. Where it goes</h4>
+      <h4>Figure 15. Where it goes</h4>
       <p class="sub">FDI stock by sector of the receiving firm, end-2023, US$ billion.</p>
       <div id="fig-sect"></div>
       <figcaption>Source: BCRA, same report. Inside manufacturing: motor vehicles $12.7 bn, food incl. grain traders $8.7 bn, chemicals $6.8 bn, basic metals $5.9 bn.</figcaption>
@@ -759,7 +766,7 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
   <div class="note"><strong>Through the course lens: an export tax by another name</strong>
     <p>Paying farmers less than the world price is an implicit export tax on Argentina's comparative-advantage goods. By Lerner symmetry it works like a tariff on imports, since both shrink trade. Today's <i>derechos de exportación</i> on soybeans (Chapter VII) carry the same logic.</p></div>
   <figure class="plate">
-    <h4>Figure 15. Argentina's share of world exports, late 1920s and 1960</h4>
+    <h4>Figure 16. Argentina's share of world exports, late 1920s and 1960</h4>
     <p class="sub">Share of world exports of each product, %.</p>
     <div id="fig-peron"></div>
     <figcaption>Source: Brambilla, Galiani and Porto (2018), "Argentine trade policies in the XX century: 60 years of solitude", <i>Latin American Economic Review</i>, and "Path-dependent import-substitution policies: the case of Argentina in the twentieth century" (<i>Latin American Economic Review</i>, 2018); chart by the team.</figcaption>
@@ -774,7 +781,7 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
     <li><strong>Foreign currency ran short.</strong> Factories needed imported machinery and inputs, paid for with farm exports that IAPI was taxing.</li>
     <li><strong>Little competition</strong> left protected firms with weak reasons to innovate, and many came to rely on government credit.</li>
   </ul>
-  <p>The result was the stop-go cycle of Chapter II. Each industrial expansion raised the demand for imported equipment until the country ran out of dollars, and a balance-of-payments crisis forced a slowdown. Manufacturing did take root, and it was still 13.6% of GDP in 2025 (WDI, NV.IND.MANF.ZS). But it remained a sector that sells at home and imports its inputs: manufactured goods such as plastics still have an RCA of only 0.251 (Figure 8).</p>
+  <p>The result was the stop-go cycle of Chapter II. Each industrial expansion raised the demand for imported equipment until the country ran out of dollars, and a balance-of-payments crisis forced a slowdown. Manufacturing did take root, and it was still 13.6% of GDP in 2025 (WDI, NV.IND.MANF.ZS). But it remained a sector that sells at home and imports its inputs: manufactured goods such as plastics still have an RCA of only 0.251 (Figure 9).</p>
   <p>Not all of the farm decline was ISI's fault. Debowicz and Segal (2014, <i>Journal of Economic History</i>) find that import substitution substantially boosted manufacturing, but that a falling land-to-labour ratio did more than ISI to explain the relative stagnation of agriculture between 1935 and 1960.</p>
   <figure class="plate">
     <h4>Table 8. Perón's policies and their long-run effects</h4>
@@ -901,6 +908,7 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
     <li><b><a href="https://wits.worldbank.org/tariff/non-tariff-measures/en/country/ARG">World Bank WITS, non-tariff measures</a></b><span class="tag">IGO</span><br>NTM coverage and frequency ratios for Argentina, overall and by sector (UNCTAD TRAINS data).</li>
     <li><b><a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/february/ambassador-greer-signs-united-states-argentina-agreement-reciprocal-trade-and-investment">USTR: US–Argentina Agreement on Reciprocal Trade and Investment</a></b><span class="tag">Government</span><br>Signing (5 Feb 2026) and main commitments; status from USTR's 2026 Trade Policy Agenda and the State Department's 2026 Investment Climate Statement.</li>
     <li><b><a href="https://policy.trade.ec.europa.eu/news/eu-mercosur-interim-trade-agreement-starts-provisionally-apply-2026-04-30_en">European Commission: EU–Mercosur provisional application</a></b><span class="tag">IGO</span> and <b><a href="https://www.efta.int/media-resources/news/efta-and-mercosur-sign-free-trade-agreement-joint-communique">EFTA–Mercosur joint communiqué</a></b><span class="tag">IGO</span><br>Agreement dates and coverage.</li>
+    <li><b><a href="https://unctadstat.unctad.org/country-profiles/theme/032/94">UNCTADstat, country profile: Argentina</a></b><span class="tag">UN</span><br>Product concentration and diversification indices of merchandise exports, 1995–2025 (Ch. III).</li>
     <li><b><a href="https://unctad.org/publication/global-trade-update-august-2025-mobilising-trade-curb-plastic-pollution">UNCTAD, Global Trade Update (August 2025)</a></b><span class="tag">UN</span><br>World plastics trade for the broad-sector RCA.</li>
     <li><b><a href="https://www.transparency.org/en/cpi">Transparency International, CPI 2025</a></b><span class="tag">NGO, required by the guidelines</span></li>
     <li><b><a href="https://www.boletinoficial.gob.ar/">Boletín Oficial de la República Argentina</a></b><span class="tag">Government</span><br>Ley 19.640 (1972); Decree 727/2021; Ley 27.742 (RIGI, 2024); Decree 423/2026; Ministry of Economy Resolution 1157/2026. Also USTR (Nov 2025 fact sheet) and the Council of the EU on EU–Mercosur.</li>
@@ -912,7 +920,7 @@ footer{background:var(--lacquer);color:#b8c8ce;font-size:14px;padding-block:22px
     <li><b><a href="https://www.naturalearthdata.com/">Natural Earth</a></b><span class="tag">Public domain</span><br>Country, province, river and lake outlines for the map, projected and simplified by the team. Terrain on the map is illustrative.</li>
   </ul>
   <h3>Methods</h3>
-  <p><strong>Revealed comparative advantage.</strong> RCA<sub>ik</sub> = (X<sub>ik</sub>/X<sub>i</sub>) ÷ (X<sub>Wk</sub>/X<sub>W</sub>). Figure 8 uses three broad sectors and Argentina's 2025 goods exports (Tom's calculation, Section 4). The product-level RCAs quoted on the map and in Chapter IX use UN Comtrade 2023 exports, with the world as the sum of 167 reporters.</p>
+  <p><strong>Revealed comparative advantage.</strong> RCA<sub>ik</sub> = (X<sub>ik</sub>/X<sub>i</sub>) ÷ (X<sub>Wk</sub>/X<sub>W</sub>). Figure 9 uses three broad sectors and Argentina's 2025 goods exports (Tom's calculation, Section 4). The product-level RCAs quoted on the map and in Chapter IX use UN Comtrade 2023 exports, with the world as the sum of 167 reporters.</p>
   <p><strong>Gravity.</strong> OLS of ln(exports to j, 2024) on ln(GDP<sub>j</sub>, 2024) and ln(distance). N = 145. Coefficients: GDP 1.155 (s.e. 0.063), distance −1.448 (0.223), R² 0.70.</p>
   <p><strong>Concentration.</strong> Herfindahl index = Σ s<sub>j</sub>² over all partner shares.</p>
   <p><strong>Export groups.</strong> HS 01–24 food and farm; 25–27 fuels and minerals; 28–40 chemicals and plastics; 71–83 metals and gold; 84–89 machinery and vehicles; the rest, including HS 99, is "other".</p>
@@ -1584,6 +1592,17 @@ hbars("#fig-mp",DATA2.mp.top.map(r=>[r[0],r[1]]),25,C("--celeste-ink"),"%","Impo
  g+=`<text x="${m.l}" y="${m.t-2}" class="lab">ln exports − 1.155 · ln GDP</text>`;
  $("#fig-grav").innerHTML=svg(W,h,g,"Size-adjusted exports against distance with the fitted gravity line")})();
 
+// Fig: UNCTAD product concentration index
+(function(){const D={"Developing economies":[[1995,0.0952],[1996,0.1125],[1997,0.1053],[1998,0.0861],[1999,0.1065],[2000,0.1327],[2001,0.1154],[2002,0.1135],[2003,0.1155],[2004,0.1237],[2005,0.1395],[2006,0.1486],[2007,0.1454],[2008,0.1669],[2009,0.1317],[2010,0.1318],[2011,0.1466],[2012,0.1414],[2013,0.1378],[2014,0.1261],[2015,0.093],[2016,0.0915],[2017,0.0935],[2018,0.104],[2019,0.0991],[2020,0.0933],[2021,0.0941],[2022,0.1044],[2023,0.0983],[2024,0.0964],[2025,0.0998]],"Developed economies":[[1995,0.0546],[1996,0.0552],[1997,0.0577],[1998,0.0604],[1999,0.0648],[2000,0.0725],[2001,0.0693],[2002,0.0702],[2003,0.0703],[2004,0.0716],[2005,0.0699],[2006,0.0673],[2007,0.0669],[2008,0.0667],[2009,0.066],[2010,0.0658],[2011,0.0672],[2012,0.0696],[2013,0.0699],[2014,0.0685],[2015,0.0665],[2016,0.0679],[2017,0.0658],[2018,0.0672],[2019,0.0672],[2020,0.0622],[2021,0.0606],[2022,0.0667],[2023,0.066],[2024,0.0669],[2025,0.067]],"Argentina":[[1995,0.1244],[1996,0.1445],[1997,0.1388],[1998,0.1345],[1999,0.13],[2000,0.137],[2001,0.1359],[2002,0.1434],[2003,0.1552],[2004,0.1422],[2005,0.1363],[2006,0.1289],[2007,0.1446],[2008,0.1446],[2009,0.1548],[2010,0.1505],[2011,0.1496],[2012,0.1514],[2013,0.1716],[2014,0.186],[2015,0.1959],[2016,0.1947],[2017,0.1794],[2018,0.2275],[2019,0.2292],[2020,0.2295],[2021,0.3095],[2022,0.2318],[2023,0.2195],[2024,0.2863],[2025,0.2776]]};
+ const S=[["Argentina","Argentina",C("--celeste-ink"),3.4],["Developing economies","Developing economies",C("--s2"),1.8],["Developed economies","Developed economies",C("--ink-2"),1.8]];
+ const h=300,m={l:44,r:170,t:14,b:30};const x=sc(1995,2025,m.l,W-m.r),y=sc(0,0.35,h-m.b,m.t);let g="";
+ for(let v=0;v<=0.35001;v+=0.05)g+=`<line class="grid" x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v.toFixed(2)}</text>`;
+ for(let yr=1995;yr<=2025;yr+=5)g+=`<text x="${x(yr)}" y="${h-10}" text-anchor="middle">${yr}</text>`;
+ S.slice().reverse().forEach(([k,n,co,w])=>{const d=D[k];g+=`<path d="M${d.map(([yr,v])=>[x(yr),y(v)]).join("L")}" fill="none" stroke="${co}" stroke-width="${w}"/>`+d.map(([yr,v])=>`<circle cx="${x(yr)}" cy="${y(v)}" r="6" fill="transparent"><title>${n}, ${yr}: ${v.toFixed(3)}</title></circle>`).join("");
+  const l=d[d.length-1];g+=`<text x="${W-m.r+8}" y="${y(l[1])+4}" style="fill:${co}" font-weight="${k==="Argentina"?700:400}">${n} ${l[1].toFixed(2)}</text>`});
+ const pk=D.Argentina.find(r=>r[0]===2021);g+=`<circle cx="${x(2021)}" cy="${y(pk[1])}" r="4" fill="${C("--gold")}" stroke="${C("--ink")}"/><text x="${x(2021)}" y="${y(pk[1])-9}" text-anchor="middle" class="lab">2021 peak ${pk[1].toFixed(2)}</text>`;
+ g+=`<text x="${m.l}" y="${m.t-2}" class="lab">Index, 0–1</text>`;
+ $("#fig-conc").innerHTML=svg(W,h,g,"UNCTAD product concentration index of exports: Argentina against developing and developed economies, 1995 to 2025")})();
 // Fig: broad-sector RCA on a log scale, bars diverging from 1
 (function(){const rows=[["Agriculture",0.598/0.057,"10.49"],["Crude oil",0.0401/0.0342,"1.173"],["Plastics",0.0106/0.0423,"0.251"]];
  const m={l:110,r:70,t:10,b:34},rh=44,h=m.t+rows.length*rh+m.b,lx=v=>Math.log10(v),x=sc(lx(0.1),lx(20),m.l,W-m.r);let g="";
