@@ -247,13 +247,14 @@ save(fig, "fig07_trade_balance_growth", "trade balance & growth",
      ["year", "goods_exports_usd_bn", "goods_imports_usd_bn", "export_growth_pct", "import_growth_pct", "goods_balance_usd_bn"])
 
 # ---------------- Section 4: broad-sector RCA ----------------
-rca = [("Agriculture", 52e9, 1.49e12), ("Crude oil", 3.49e9, 890e9), ("Plastics", 924.26e6, 1.1e12)]
-XA, XW = 87e9, 26e12
-vals = [(x / XA) / (w_ / XW) for _, x, w_ in rca]
+rca = [("Agriculture", 52e9, 1.49e12, 0.598, 0.057, "10.49"), ("Crude oil", 3.49e9, 890e9, 0.0401, 0.0342, "1.173"),
+       ("Plastics", 924.26e6, 1.1e12, 0.0106, 0.0423, "0.251")]  # Tom's rounded shares and results, as in the group doc
+vals = [sa / sw for *_, sa, sw, _ in rca]
+labs = [r[-1] for r in rca]
 fig, a = plt.subplots(figsize=(9, 3.6))
-for i, ((n, *_), v) in enumerate(zip(rca[::-1], vals[::-1])):
+for i, ((n, *_), v, lab) in enumerate(zip(rca[::-1], vals[::-1], labs[::-1])):
     a.barh(i, math.log10(v), color=GREEN if v >= 1 else RED, height=0.55)
-    a.text(math.log10(v) + (0.03 if v >= 1 else -0.03), i, f"RCA = {v:.2f}", va="center", ha="left" if v >= 1 else "right", fontsize=10, fontweight="bold")
+    a.text(math.log10(v) + (0.03 if v >= 1 else -0.03), i, f"RCA = {lab}", va="center", ha="left" if v >= 1 else "right", fontsize=10, fontweight="bold")
 a.set_yticks(range(3), [n for n, *_ in rca[::-1]])
 ticks = [0.1, 0.25, 0.5, 1, 2, 5, 10, 20]
 a.set_xticks([math.log10(t) for t in ticks], [str(t) for t in ticks])
@@ -264,8 +265,8 @@ a.grid(axis="y", visible=False)
 suptitle(fig, "Revealed comparative advantage in three broad sectors, 2025", "Green: advantage (Argentina exports). Red: disadvantage (Argentina imports).")
 layout(fig)
 save(fig, "fig08_rca_broad_sectors", "broad RCA",
-     "Team calculation, RCA = (sector share of Argentina's exports) / (sector share of world exports). Argentina's 2025 goods exports: World Bank WDI; sector and world totals: WTO, UNCTAD, WITS.",
-     [[n, x / 1e9, w_ / 1e9, round(v, 3)] for (n, x, w_), v in zip(rca, vals)], ["sector", "argentina_exports_usd_bn", "world_exports_usd_bn", "rca"])
+     "Team calculation (Tom, Section 4), RCA = (sector share of Argentina's exports) / (sector share of world exports). Argentina's 2025 goods exports: World Bank WDI; sector and world totals: WTO, UNCTAD, WITS.",
+     [[n, x / 1e9, w_ / 1e9, sa, sw, lab] for n, x, w_, sa, sw, lab in rca], ["sector", "argentina_exports_usd_bn", "world_exports_usd_bn", "argentina_share", "world_share", "rca"])
 
 # ---------------- Section 6: FDI inflows 1970-2025 (replaces the World Bank screenshot) ----------------
 fdi = wb("long_BX.KLT.DINV.WD.GD.ZS.json")
